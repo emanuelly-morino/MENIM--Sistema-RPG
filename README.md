@@ -79,22 +79,6 @@ http://localhost:5173
 
 **OBS:** É necessário manter os dois terminais abertos enquanto utilizamos o sistema, pois um executa o backend e o outro o frontend.
 
-## → Execução utilizando DOCKER (opcional)
-
-Também é possível iniciar o sistema utilizando o Docker.
-
-Na pasta principal do projeto, executamos:
-
-```bash
-docker compose up --build
-```
-
-Assim, o Docker inicia o banco de dados, o backend e o frontend.
-
-Para acessar o sistema, utilizamos:
-
-http://localhost:5173
-
 ## → Finalização
 
 Para encerrar os servidores, basta utilizar `Ctrl + C` nos terminais que estão executando o backend e o frontend.
