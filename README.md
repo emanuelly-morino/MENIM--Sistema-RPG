@@ -1,6 +1,6 @@
 # Sistema de Ficha de RPG — Grimório
 
-**Nomes:** Emanuelly Hanada Morino e Nicole dos Santos  
+**Nomes:** Emanuelly Hanada Morino, Isabelle Kathleen Rocha do Amaral, Mayara Cristina Schweder, Milena Leticia Hornburg e Nicole dos Santos 
 **Turma:** 302 - Informática
 
 ## → Clonagem do Repositório
