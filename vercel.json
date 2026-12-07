@@ -1,9 +1,10 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "$schema": "https://vercel.sh",
   "services": {
     "backend": {
       "root": "Sistema de Ficha de RPG/backend",
-      "framework": "flask"
+      "framework": "flask",
+      "entrypoint": "run.py"
     },
     "frontend": {
       "root": "Sistema de Ficha de RPG/frontend",
