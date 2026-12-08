@@ -7,3 +7,5 @@ marshmallow==3.23.1
 python-dotenv==1.0.1
 pytest==8.3.4
 
+psycopg[binary]
+psycopg2-binary
