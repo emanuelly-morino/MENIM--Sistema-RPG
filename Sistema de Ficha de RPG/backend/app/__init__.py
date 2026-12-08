@@ -38,7 +38,11 @@ def create_app(config=None):
         return jsonify(error={"message": description}), getattr(error, "code", 500)
 
     with app.app_context():
-        db.create_all()
+    db.create_all()
+    try:
         seed_database()
-    return app
+    except Exception:
+        db.session.rollback()
+return app
+
 
